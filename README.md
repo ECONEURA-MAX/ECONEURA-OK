@@ -2,7 +2,7 @@
 
 **Plataforma SaaS de Inteligencia Colectiva Empresarial**
 
-[![CI](https://github.com/ECONEURA-MAX/ECONEURA-/actions/workflows/ci.yml/badge.svg)](https://github.com/ECONEURA-MAX/ECONEURA-/actions/workflows/ci.yml)
+[![CI](https://github.com/ECONEURA-MAX/ECONEURA-OK/actions/workflows/ci.yml/badge.svg)](https://github.com/ECONEURA-MAX/ECONEURA-OK/actions/workflows/ci.yml)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-20.x-brightgreen.svg)](https://nodejs.org)
 [![Azure](https://img.shields.io/badge/Azure-Ready-blue.svg)](https://azure.microsoft.com)
